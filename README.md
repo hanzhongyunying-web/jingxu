@@ -6,7 +6,7 @@
 
 ## 在线预览
 
-- GitHub Pages：**https://hanzhongyunying-web.github.io/ming/**（打开后自动跳转至演示页）
+- GitHub Pages：**https://hanzhongyunying-web.github.io/jingxu/**（打开后自动跳转至演示页）
 
 ## 目录结构
 
