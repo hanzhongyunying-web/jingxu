@@ -1,0 +1,199 @@
+:root {
+ --ink:#16171c;
+ --bg:#f7f7f7;
+ --accent:#207953;
+ --accent-deep:#125c3c;
+ --line:#e5e9e7;
+}
+#portal { min-height:100dvh; background:#f5f7f6 }
+#portal .icon { flex-shrink:0 }
+.portal-top {
+ display:flex; justify-content:space-between; align-items:center; gap:12px;
+ min-height:72px; padding:10px max(24px,calc((100vw - 1216px)/2)); background:white; border-bottom:1px solid var(--line);
+}
+.portal-brandline,.portal-actions,.department-heading {
+ display:flex; align-items:center; flex-wrap:wrap; gap:12px;
+}
+.portal-actions { justify-content:flex-end }
+.portal-top .brand { flex:none }
+.portal-top .brand .logo { flex-shrink:0 }
+.tier-label { font-size:13px; color:#29513e; background:#eaf3ed; padding:5px 9px; border-radius:7px }
+.portal-content { max-width:1264px; margin:0 auto; padding:39px 24px 40px }
+.portal-content h1 { font-size:clamp(28px,3.7vw,46px); line-height:1.2; outline:none }
+.portal-intro { font-size:16px; color:#59675f; margin:12px 0 27px }
+.portal-kind { display:block; color:#39775a; font-size:13px; font-weight:650; margin-bottom:10px }
+.tier-picker { padding-top:clamp(36px,7vw,96px) }
+.tier-grid,.department-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px }
+.tier-card,.department-card,.login-panel {
+ background:#fff; border:1px solid #dfe6e1; border-radius:20px;
+ box-shadow:0 8px 28px #223e2c09;
+}
+.tier-card { display:flex; flex-direction:column; align-items:flex-start; padding:27px }
+.tier-card.tier-b { border-color:#7bb898; background:#fbfffd }
+.tier-letter {
+ display:inline-grid; place-items:center; width:48px; height:48px;
+ background:#eaf2ed; color:#1a5b3d; font-weight:730; font-size:22px; border-radius:14px; margin-bottom:21px;
+}
+.tier-b .tier-letter { color:white; background:#207953 }
+.tier-c .tier-letter { color:#f1fff6; background:#24392e }
+.tier-card h2 { font-size:22px; letter-spacing:-.02em }
+.tier-card h3 { margin:9px 0 5px; font-size:16px }
+.tier-card p,.department-card p { color:#58665e }
+.tier-card ul { list-style:none; padding:0; margin:20px 0 25px; display:grid; gap:9px }
+.tier-card li { display:flex; gap:8px; align-items:center }
+.tier-card li .icon { color:#207953 }
+.tier-card .tier-enter { margin-top:auto; width:100%; justify-content:space-between; flex-direction:row-reverse }
+.role-picker { padding-top:24px }
+.role-picker h1 { font-size:clamp(28px,3.1vw,40px) }
+.role-picker .portal-intro { margin:8px 0 16px }
+.executive-entry {
+ position:relative; isolation:isolate; overflow:hidden; display:flex; align-items:center;
+ width:100%; min-height:164px; padding:20px 29px; margin:0 0 18px; border-radius:20px;
+ color:#fff; background:#16372d; border:1px solid #274b3d;
+ box-shadow:0 8px 22px #16372d20; text-align:left;
+}
+.executive-entry:hover { background:#1a4638; box-shadow:0 10px 26px #13332a37 }
+.executive-entry:focus-visible { outline:3px solid #3fa77a; outline-offset:4px }
+.executive-copy { display:grid; justify-items:start; gap:8px; z-index:1 }
+.executive-title { display:flex; align-items:center; gap:10px }
+.executive-title strong { font-size:clamp(25px,2.65vw,36px); line-height:1.2 }
+.executive-title .icon { color:#9de0be }
+.executive-topics { font-size:14px; color:#d2e8dc }
+.executive-open {
+ display:inline-flex; align-items:center; gap:8px; padding:7px 12px; margin-top:3px;
+ border-radius:99px; color:#153a2c; background:#c7f0d8; font-weight:680;
+}
+.executive-open .icon { transition:transform .18s var(--ease) }
+.executive-entry:hover .executive-open .icon { transform:translateX(3px) }
+.executive-art {
+ position:absolute; inset-block:0; right:0; width:51%; min-width:300px;
+ display:grid; place-items:center; color:#bcebd0;
+ background:radial-gradient(ellipse at 60% 55%,#346650 0%,#254a3d 36%,transparent 68%);
+}
+.executive-orbit {
+ position:absolute; left:56%; top:50%; width:min(78%,390px); height:110px;
+ border:1px solid #8eddb354; border-radius:50%; transform:translate(-50%,-50%) rotate(-9deg);
+}
+.executive-orbit-tight {
+ width:min(63%,315px); height:88px;
+ border-color:#b1e9c93d; transform:translate(-50%,-50%) rotate(11deg);
+}
+.executive-emblem,.executive-node {
+ display:grid; place-items:center; position:absolute; aspect-ratio:1; border:1px solid #adf5cd66;
+ border-radius:14px; background:#315b4a; box-shadow:0 6px 20px #08261f43;
+}
+.executive-emblem { left:56%; top:50%; transform:translate(-50%,-50%); width:82px; border-radius:23px }
+.executive-node { width:42px }
+.executive-node-flow { left:25%; top:29% }
+.executive-node-cost { left:76%; top:18% }
+.executive-node-chart { left:72%; bottom:14% }
+.department-card { display:flex; flex-direction:column; min-height:258px; padding:16px }
+.department-card h2 { font-size:18px; letter-spacing:0 }
+.department-card p { margin:8px 0 10px }
+.employee-positions,.lead-positions { display:grid; gap:6px }
+.employee-positions { flex:1; align-content:start }
+.lead-positions { margin-top:12px }
+.position-link {
+ display:flex; align-items:center; justify-content:space-between; text-align:left;
+ width:100%; min-height:34px; padding:7px 10px; background:#f4f6f5; border-radius:8px;
+}
+.position-link:hover { background:#e4efe8 }
+.supervisor-entry {
+ display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:9px;
+ width:100%; min-height:59px; padding:9px; text-align:left; color:#174932;
+ background:#eaf5ee; border:1px solid #bcdcc8; border-radius:11px;
+}
+.supervisor-entry:hover { background:#dff0e6; border-color:#83bd9d }
+.supervisor-symbol {
+ display:grid; place-items:center; width:33px; height:33px; border-radius:8px; background:#225940; color:#fff;
+}
+.supervisor-copy { display:grid; gap:2px; min-width:0 }
+.supervisor-copy strong { font-size:14px; font-weight:700 }
+.supervisor-copy small { font-size:12px; color:#315e49; line-height:1.4 }
+.login-content {
+ display:grid; grid-template-columns:minmax(0,1.62fr) minmax(0,1fr); gap:17px;
+ align-items:stretch; padding-top:clamp(32px,6vw,82px);
+}
+.login-panel { align-self:stretch; padding:clamp(24px,4vw,47px); display:flex; flex-direction:column; justify-content:center }
+.login-panel h1 { font-size:clamp(27px,3.25vw,38px) }
+.login-panel>p { margin:10px 0 0; color:#52665a }
+.login-panel .login-hint { margin-top:14px; font-size:13px }
+.login-fields { display:grid; gap:13px; margin:24px 0 17px }
+.login-fields label { display:grid; gap:5px; font-weight:620 }
+.login-fields input { background:#f4f6f5; color:#54615a; border:1px solid #dfe7e2; border-radius:9px; height:43px; padding:0 12px; width:100% }
+.login-fields input::placeholder { color:#67786f }
+.login-enter { justify-content:space-between; flex-direction:row-reverse }
+.login-scene {
+ --scene-ink:#2b684e; --scene-paper:#e6f1e9;
+ position:relative; display:flex; flex-direction:column; justify-content:space-between;
+ min-width:0; min-height:465px; overflow:hidden; padding:29px; border:1px solid #d0dfd6; border-radius:20px;
+ background:linear-gradient(140deg,#ffffffe0,var(--scene-paper)),
+  repeating-linear-gradient(0deg,transparent 0 23px,#ffffffa0 23px 24px);
+ color:var(--scene-ink);
+}
+.scene-blue { --scene-paper:#e3edf5; --scene-ink:#315a72 }
+.scene-violet { --scene-paper:#eeebf8; --scene-ink:#594778 }
+.scene-sand { --scene-paper:#f4ebdf; --scene-ink:#755536 }
+.scene-heading,.scene-steps { z-index:1 }
+.scene-heading span { font-size:13px }
+.scene-heading h2 { font-size:clamp(22px,2.6vw,32px); margin:8px 0 }
+.scene-heading p { color:var(--scene-ink) }
+.scene-diagram { margin:16px auto 20px; width:min(100%,280px); aspect-ratio:1.45; position:relative }
+.scene-layer {
+ display:grid; place-items:center; position:absolute; width:62%; height:67%;
+ border:1px solid currentColor; border-radius:18px; background:#ffffffba; box-shadow:0 8px 22px #202b2930;
+}
+.layer-back { top:10%; left:13%; transform:rotate(-9deg); opacity:.44; justify-items:start; padding-left:8%; background:var(--scene-paper) }
+.layer-middle { top:17%; left:22%; transform:rotate(-5deg); opacity:.64 }
+.layer-front { top:23%; left:33%; transform:rotate(-2deg) }
+.scene-steps { display:flex; flex-wrap:wrap; align-items:center; gap:7px }
+.scene-steps span { background:#ffffffb0; border-radius:7px; padding:5px 8px; font-size:13px }
+.version-switch { display:grid; gap:6px }
+.version-switch .list-row { justify-content:flex-start; text-align:left }
+.visually-hidden { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
+.sidebar .nav-item.active { background:#1b1e1d; color:white; box-shadow:inset 0 1px #ffffff40 }
+.role-metrics { grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr)) }
+.workload { padding:7px 18px 14px }
+.workload>div { display:flex; justify-content:space-between; gap:9px; padding:9px 0; border-bottom:1px solid var(--line) }
+.ledger-metric-filter { display:flex; align-items:center; gap:10px; padding:5px 14px }
+#main h1:focus { outline:none }
+.handoff-summary { cursor:default }
+@media (min-width:951px) {
+ .role-picker .department-grid { row-gap:14px }
+ .department-card { padding:14px 16px }
+ .department-card p { margin:7px 0 8px }
+ .employee-positions { gap:5px }
+ .position-link { min-height:32px; padding-block:6px }
+ .lead-positions { margin-top:10px }
+}
+@media (max-width:950px) {
+ .portal-top { padding:10px 20px }
+ .tier-card { padding:20px }
+ .department-grid { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}
+@media (max-width:650px) {
+ .portal-top { padding:9px 13px; align-items:flex-start; min-height:60px }
+ .portal-brandline,.portal-actions { gap:6px }
+ .portal-actions .btn { height:auto; min-height:35px; padding:6px 8px; font-size:12px }
+ .portal-top .brand small { display:none }
+ .portal-content { padding:25px 13px 28px }
+ .portal-intro { margin:9px 0 17px; font-size:14px }
+ .tier-grid,.department-grid,.login-content { grid-template-columns:minmax(0,1fr); gap:11px }
+ .tier-card { padding:18px }
+ .tier-letter { margin-bottom:12px }
+ .department-card { min-height:0 }
+ .executive-entry { min-height:151px; padding:18px 14px; margin-bottom:12px }
+ .executive-copy { gap:6px }
+ .executive-art { width:46%; min-width:0; opacity:.55; right:-12px }
+ .executive-emblem { width:56px; border-radius:16px }
+ .executive-emblem .icon { width:32px }
+ .executive-node { display:none }
+ .executive-orbit { width:105%; height:79px }
+ .executive-orbit-tight { width:80%; height:62px }
+ .supervisor-entry { min-height:60px }
+ .login-panel { order:-1 }
+ .login-scene { min-height:0; padding:18px }
+ .scene-diagram { width:min(82%,220px); margin:10px auto }
+ .scene-layer svg { width:min(63%,68px) }
+ .role-metrics { grid-template-columns:repeat(2,minmax(0,1fr)) }
+}

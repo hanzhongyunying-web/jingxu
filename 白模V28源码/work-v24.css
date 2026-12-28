@@ -1,0 +1,31 @@
+
+.jx-work-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:18px;margin:18px 0}
+.jx-work-layout .panel+.panel{margin-top:16px}
+.jx-queue-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.jx-queue{display:flex;flex-direction:column;gap:4px;align-items:flex-start;text-align:left;padding:14px 16px;border:1px solid #e2e9e5;background:white;border-radius:14px;color:#20352d}
+.jx-queue strong{font-size:24px;font-variant-numeric:tabular-nums}
+.jx-queue.active{border-color:#278064;background:#edf8f3}
+.jx-section-tabs,.spacer-bottom{margin-bottom:12px}
+.jx-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.jx-facts>div,.jx-compare-result,.jx-quiz-question{padding:12px;border:1px solid #dfe9e3;border-radius:12px;margin-bottom:8px;overflow-wrap:anywhere}
+.jx-facts p,.jx-learning-notes p,.jx-compare-result p{white-space:pre-line}
+.jx-compare,.jx-preview-fields{min-width:0;border:0}
+.jx-compare .field{margin:8px 0}
+.jx-service-note{border-inline-start:2px solid #579983;padding-inline-start:12px}
+.jx-feature-table small{display:block;color:#55716a;font-size:11px}
+.jx-feature-table{min-width:610px}
+.feature-filters{margin-bottom:14px}
+#feature-count{margin-bottom:8px;color:#55716a}
+.jx-preview-fields{padding:0;margin:0}
+.jx-preview-fields fieldset{min-width:0}
+#rule-op,#rule-value{min-width:0}
+.jx-learning-notes{padding:12px;border-radius:12px;background:#f2f7f5;margin:12px 0}
+.jx-print{padding:18px 8px;white-space:pre-line}
+@media(max-width:700px){
+ .jx-work-layout,.jx-facts{grid-template-columns:minmax(0,1fr)}
+ .jx-queue-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .jx-queue{padding:10px;min-width:0}
+ .jx-queue strong{font-size:20px}
+ .feature-filters{grid-template-columns:minmax(0,1fr)}
+}
+@media print{body:has(.jx-print)>*:not(#dialog){display:none!important}body:has(.jx-print) #dialog{position:static;inset:auto;width:100%;max-width:none;max-height:none;overflow:visible;border:none;box-shadow:none;transform:none}body:has(.jx-print) #dialog *:not(.jx-print):not(.jx-print *){color:inherit}body:has(.jx-print) #dialog .drawer-head,body:has(.jx-print) #dialog .form-actions,body:has(.jx-print) #dialog .detail-backbar,body:has(.jx-print) #dialog .layer-path{display:none}}

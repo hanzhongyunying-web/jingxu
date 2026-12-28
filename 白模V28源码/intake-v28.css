@@ -1,0 +1,56 @@
+/* File intake uses the same workspace colors, including dark mode. */
+#dialog.intake-sheet28 {width:min(760px,100vw)}
+.intake-intro28 {display:flex;gap:12px;align-items:center;margin:0 0 14px}
+.intake-icon28 {display:grid;place-items:center;flex:0 0 46px;height:46px;border-radius:12px;background:var(--jade-soft);color:var(--accent)}
+.intake-intro28 h3 {font-size:17px;margin-bottom:4px}
+.intake-intro28 p,.intake-source-head28 small {font-size:13px;color:var(--muted)}
+.intake-drop28 {position:relative;display:grid;gap:4px;place-items:center;padding:19px 11px;text-align:center;
+ border:1px dashed color-mix(in srgb,var(--accent) 45%,var(--line));background:var(--bg);border-radius:10px;cursor:pointer}
+.intake-drop28:is(:hover,:focus-within,.is-over) {border-color:var(--accent);background:var(--jade-soft)}
+.intake-drop28 input {position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.intake-drop28 b {color:var(--accent)}
+.intake-drop28 small,.intake-progress28 {color:var(--muted);font-size:12px}
+.intake-progress28 {margin:8px 0;overflow-wrap:anywhere}
+.intake-source-head28 {display:grid;grid-template-columns:minmax(0,1fr) minmax(160px,.65fr);gap:10px;align-items:end;margin:12px 0}
+.intake-source-head28 b,.intake-source-head28 small{display:block;overflow-wrap:anywhere}
+.intake-source28 {margin:8px 0}
+.intake-map28,.intake-raw28 {border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--surface);margin:10px 0}
+.intake-map28 summary,.intake-raw28 summary {font-weight:650;cursor:pointer}
+.intake-map-grid28 {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px 9px;margin-top:8px;max-height:260px;overflow:auto}
+.intake-map-row28 {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:6px;align-items:center;font-size:12px}
+.intake-map-row28 span {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted)}
+.intake-map-row28 select {padding:4px;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);min-width:0}
+.intake-counts28 {display:flex;gap:10px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:10px 0}
+.intake-counts28 span {background:var(--soft);border:1px solid var(--line);padding:3px 7px;border-radius:6px}
+.intake-rows28 {list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.intake-row28 {display:flex;align-items:center;gap:9px;padding:9px;border-bottom:1px solid var(--line)}
+.intake-row28:last-child {border-bottom:0}
+.intake-row28>div {flex:1;min-width:0}
+.intake-row28 b,.intake-row28 small {display:block;overflow-wrap:anywhere}
+.intake-row28 small {font-size:12px;color:var(--muted)}
+.intake-row28.needs-check small {color:var(--notice-ink)}
+.intake-errors28 {color:var(--danger-ink);background:var(--danger-surface);padding:8px 12px;border-radius:8px;margin:10px 0;overflow-wrap:anywhere;font-size:13px}
+ul.intake-errors28 {list-style:none}
+.intake-result28 {color:var(--accent);background:var(--jade-soft);padding:9px 12px;border-radius:8px;margin:10px 0}
+.intake-pager28,.intake-actions28 {display:flex;align-items:center;justify-content:space-between;gap:8px;margin:10px 0;font-size:12px;color:var(--muted)}
+.intake-actions28 {position:sticky;bottom:0;background:var(--surface);padding:10px 0;margin-bottom:0}
+.intake-raw28 pre {max-height:200px;overflow:auto;white-space:pre-wrap;font-size:12px}
+.intake-edit28 .fields {margin:10px 0}
+.import-top28 {flex:none}
+@media(max-width:600px){
+ .intake-source-head28,.intake-map-grid28{grid-template-columns:minmax(0,1fr)}
+ .intake-actions28 {align-items:flex-start;flex-direction:column}
+ .intake-actions28 button{width:100%}
+ .intake-row28 .btn {padding-inline:6px;min-width:46px}
+ .topbar .crumb {display:none}
+}
+
+.intake-highlight28 {display:block;color:var(--muted);font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:480px){
+ .topbar .toolbar .ai-btn {width:33px;padding:0;justify-content:center}
+ .topbar .toolbar .ai-btn span {display:none}
+}
+@media(max-width:360px){
+ .topbar .toolbar {gap:1px}
+ .topbar .toolbar :is(.iconbtn,.ai-btn,.appearance-toggle27) {width:29px;min-width:29px}
+}

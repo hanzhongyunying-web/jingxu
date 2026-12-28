@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="referrer" content="no-referrer">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; worker-src blob:; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+ <title>经续检测 · 智能平台演示 V2.8</title>
+ <style>/* STYLE */</style>
+</head>
+<body>
+ <div id="portal"></div>
+ <div class="app" hidden>
+  <aside id="sidebar" class="sidebar" aria-label="系统导航"></aside>
+  <button id="scrim" class="scrim" data-action="menu" aria-label="关闭导航" hidden></button>
+  <div class="workspace"><header id="topbar" class="topbar"></header><nav id="work-tabs" aria-label="工作页面" hidden></nav><main id="main"></main></div>
+ </div>
+ <dialog id="brand-intro" aria-labelledby="brand-intro-title"></dialog>
+ <dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+ <section id="scenario-controls" aria-label="场景演示控制" hidden></section>
+ <div id="toast" hidden role="status"></div>
+ <noscript>此白模需要开启浏览器 JavaScript。</noscript>
+ <script>/* SCRIPT */</script>
+</body>
+</html>

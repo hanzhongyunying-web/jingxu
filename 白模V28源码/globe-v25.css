@@ -1,0 +1,34 @@
+/* Brand relief, independent of actual business points and labels. */
+.jade-bench{position:absolute;inset:0;display:grid;place-items:center;isolation:isolate;pointer-events:none;container-type:size;overflow:hidden}
+.jade-bench>.jx-mark{position:absolute;width:185%;height:185%;max-width:185%;max-height:185%;fill:#c6d9d4;filter:drop-shadow(-1px -1px 1px white) drop-shadow(1px 2px 2px #597a7047);opacity:.39}
+.jade-bench>.orbit-lines{width:min(81cqh,81cqw);top:50%;opacity:.69}
+.jade-bench .orbit-lines em{opacity:.8}
+.jade-bench .orbit-lines i{border-color:#4a857637}
+.stage-world .jade-bench{inset:-4%;mask-image:radial-gradient(ellipse,#000 58%,transparent 90%)}
+.map-globe-surface{background:radial-gradient(ellipse at 48% 41%,#fdfefe 5%,#edf5f2 56%,#dce9e6 100%);isolation:isolate}
+.map-globe-surface .jade-bench:after{content:"";width:53%;height:5%;position:absolute;bottom:7%;left:23.5%;background:radial-gradient(ellipse,#16433745,transparent 65%);filter:blur(6px)}
+.map-globe-surface canvas{position:relative;z-index:1;filter:drop-shadow(1px 10px 12px #063b3422);outline-offset:-7px}
+.map-globe-surface canvas:active{cursor:grabbing}
+.map-globe-surface .map-globe-labels{z-index:3}
+.map-globe-surface .globe-home,.login-labels25 .globe-home{position:absolute;pointer-events:auto;border:1px solid white;background:linear-gradient(140deg,#fff,#eaf9f2e6);color:#074a3d;padding:6px 10px;border-radius:11px;box-shadow:0 3px 13px #043c3436;white-space:nowrap;backdrop-filter:blur(9px);font-size:12px}
+.map-globe-surface .globe-home:hover{background:#fff}
+.map-globe-surface .map-skip{z-index:4}
+.market-v22.map-morphing .map-globe-surface canvas{pointer-events:none}
+.market-v22.map-morphing .jade-bench{opacity:.22}
+.map-globe-surface .jade-bench{transition:opacity .5s ease}
+.show-globe .map-globe-surface{animation:board-enter .36s both}
+#market-board .map-variants button[aria-pressed=true]{color:#075749;border-color:#b9d9cf;background:#e3f3ed;border-radius:10px}
+html[data-tier=c] .executive-screen{background:radial-gradient(ellipse at 53% 0%,#e7f3ed,transparent 60%),#eff4f2}
+html[data-tier=c] .board-grid .board-pane{border:1px solid #d7e6e1;box-shadow:0 8px 24px -23px #003d2b69;border-radius:20px}
+html[data-tier=c] .board-hero h1{color:#052f29}
+html[data-tier=c] .board-map-viewport{border-top:1px solid #daeae5;border-bottom:1px solid #dbe8e4}
+html[data-tier=c] .board-risk-item:not(.has-risk){background:linear-gradient(120deg,#f6f9f8,#f1f6f4);border-color:#e9f0ee}
+html[data-tier=c] .board-map-tab[aria-pressed=true]{background:#0a5d51;color:white}
+html[data-tier=c] .board-metrics button{transition:background .15s ease,box-shadow .2s}
+html[data-tier=c] .board-metrics button:hover{box-shadow:inset 3px 0 #21896f;background:#f2f8f5}
+html[data-tier=b] .board-grid .board-pane{border-radius:17px}
+html[data-tier=b] .market-v22 .board-map-viewport{background:radial-gradient(ellipse at center,#f8fbfa,#deeeeb)}
+@media(max-width:780px){
+ .map-globe-surface .globe-home{font-size:10px;padding:3px 6px}
+ .map-globe-surface .globe-home svg{width:12px;height:12px}
+}
